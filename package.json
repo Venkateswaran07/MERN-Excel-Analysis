@@ -1,0 +1,25 @@
+{
+  "name": "mern-excel-analysis",
+  "version": "1.0.0",
+  "description": "thayava senji server ahh thodatheenga \r pls don't touch the server file pls",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Venkateswaran07/MERN-Excel-Analysis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Venkateswaran07/MERN-Excel-Analysis/issues"
+  },
+  "homepage": "https://github.com/Venkateswaran07/MERN-Excel-Analysis#readme",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.7.1"
+  }
+}

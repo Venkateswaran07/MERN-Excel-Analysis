@@ -25,8 +25,7 @@ function Login() {
       const res = await axios.post("http://localhost:5000/api/login", formData);
       setMessage("✅ Login successful!");
       console.log("Login response:", res.data);
-      // Navigate to another page after successful login, e.g., dashboard
-      // navigate("/dashboard");
+      navigate("/dashboard"); // ✅ This line is now active
     } catch (err) {
       console.error("❌ Login failed:", err.response?.data || err.message);
       setMessage("❌ Invalid credentials.");
